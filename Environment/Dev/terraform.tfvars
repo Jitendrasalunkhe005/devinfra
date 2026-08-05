@@ -8,6 +8,10 @@ devrg = {
         name = "devrg"
         location = "centralus"
     }
+     rg2= {
+        name = "devrg"
+        location = "centralus"
+    }
 
 }
 
