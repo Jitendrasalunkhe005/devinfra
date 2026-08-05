@@ -4,6 +4,11 @@ devrg = {
         location = "centralus"
     }
 
+    rg1= {
+        name = "devrg"
+        location = "centralus"
+    }
+
 }
 
 devvnet = {
